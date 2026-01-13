@@ -1,0 +1,223 @@
+/* RESET BÁSICO */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #0f172a; /* azul escuro */
+  color: #e5e7eb;
+  line-height: 1.6;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  color: #cbd5f5;
+  margin-bottom: 2rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  background-color: #3b82f6;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #2563eb;
+}
+
+/* SEÇÕES */
+section {
+  margin-bottom: 4rem;
+}
+
+section h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid #3b82f6;
+  padding-left: 1rem;
+}
+
+/* SOBRE */
+.sobre p {
+  margin-bottom: 1rem;
+  color: #d1d5db;
+}
+
+/* PROJETOS */
+.projetos {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.projeto {
+  background-color: #020617;
+  border-radius: 10px;
+  padding: 2rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.projeto:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.projeto-info h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.8rem;
+}
+
+.projeto-info p {
+  color: #cbd5f5;
+  margin-bottom: 1rem;
+}
+
+.projeto-info ul {
+  list-style: none;
+  margin-bottom: 1.2rem;
+}
+
+.projeto-info ul li {
+  margin-bottom: 0.4rem;
+  padding-left: 1rem;
+  position: relative;
+}
+
+.projeto-info ul li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #3b82f6;
+}
+
+.links a {
+  margin-right: 1rem;
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* ícone + texto nos links dos cards */
+.links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.links a svg {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
+
+/* SKILLS */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+}
+
+.skills-grid span {
+  background-color: #020617;
+  padding: 0.8rem;
+  text-align: center;
+  border-radius: 6px;
+  font-weight: bold;
+  color: #cbd5f5;
+}
+
+/* OBJETIVO */
+.objetivo p {
+  color: #d1d5db;
+}
+
+/* CONTATO */
+.contato p {
+  margin-bottom: 0.5rem;
+  color: #cbd5f5;
+}
+
+/* Alinhar ícone e link do GitHub à esquerda, centralizados verticalmente */
+.contato .contact-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.contato .contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #3b82f6;
+  text-decoration: none;
+}
+
+.contato .contact-link svg {
+  flex: 0 0 20px;
+}
+
+.contato .contact-link:hover {
+  text-decoration: none;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 1.5rem;
+  background-color: #020617;
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+
+  section h2 {
+    font-size: 1.6rem;
+  }
+
+  .container {
+    padding: 2rem 1rem;
+  }
+}
